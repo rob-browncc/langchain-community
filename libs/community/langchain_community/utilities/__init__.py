@@ -152,6 +152,9 @@ if TYPE_CHECKING:
     from langchain_community.utilities.twilio import (
         TwilioAPIWrapper,
     )
+    from langchain_community.utilities.unirate import (
+        UniRateAPIWrapper,
+    )
     from langchain_community.utilities.wikipedia import (
         WikipediaAPIWrapper,
     )
@@ -220,6 +223,7 @@ __all__ = [
     "TensorflowDatasets",
     "TextRequestsWrapper",
     "TwilioAPIWrapper",
+    "UniRateAPIWrapper",
     "WikipediaAPIWrapper",
     "WolframAlphaAPIWrapper",
     "YouSearchAPIWrapper",
@@ -281,6 +285,7 @@ _module_lookup = {
     "TensorflowDatasets": "langchain_community.utilities.tensorflow_datasets",
     "TextRequestsWrapper": "langchain_community.utilities.requests",
     "TwilioAPIWrapper": "langchain_community.utilities.twilio",
+    "UniRateAPIWrapper": "langchain_community.utilities.unirate",
     "WikipediaAPIWrapper": "langchain_community.utilities.wikipedia",
     "WolframAlphaAPIWrapper": "langchain_community.utilities.wolfram_alpha",
     "YouSearchAPIWrapper": "langchain_community.utilities.you",

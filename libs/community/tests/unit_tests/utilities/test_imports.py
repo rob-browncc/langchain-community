@@ -53,6 +53,7 @@ EXPECTED_ALL = [
     "TensorflowDatasets",
     "TextRequestsWrapper",
     "TwilioAPIWrapper",
+    "UniRateAPIWrapper",
     "WikipediaAPIWrapper",
     "WolframAlphaAPIWrapper",
     "YouSearchAPIWrapper",

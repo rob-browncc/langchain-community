@@ -130,6 +130,7 @@ EXPECTED_ALL = [
     "TavilyAnswer",
     "TavilySearchResults",
     "Tool",
+    "UniRateExchangeTool",
     "VectorStoreQATool",
     "VectorStoreQAWithSourcesTool",
     "WikipediaQueryRun",

@@ -310,6 +310,9 @@ if TYPE_CHECKING:
         TavilyAnswer,
         TavilySearchResults,
     )
+    from langchain_community.tools.unirate.tool import (
+        UniRateExchangeTool,
+    )
     from langchain_community.tools.vectorstore.tool import (
         VectorStoreQATool,
         VectorStoreQAWithSourcesTool,
@@ -472,6 +475,7 @@ __all__ = [
     "SteamshipImageGenerationTool",
     "TavilyAnswer",
     "TavilySearchResults",
+    "UniRateExchangeTool",
     "VectorStoreQATool",
     "VectorStoreQAWithSourcesTool",
     "WikipediaQueryRun",
@@ -626,6 +630,7 @@ _module_lookup = {
     "TavilyAnswer": "langchain_community.tools.tavily_search",
     "TavilySearchResults": "langchain_community.tools.tavily_search",
     "Tool": "langchain_core.tools",
+    "UniRateExchangeTool": "langchain_community.tools.unirate.tool",
     "VectorStoreQATool": "langchain_community.tools.vectorstore.tool",
     "VectorStoreQAWithSourcesTool": "langchain_community.tools.vectorstore.tool",
     "WikipediaQueryRun": "langchain_community.tools.wikipedia.tool",
